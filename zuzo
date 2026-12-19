@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Zuzo — one-command launcher. No dependencies needed (Python 3.10+ standard library).
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PYTHONPATH="$DIR/src${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m zuzo "$@"

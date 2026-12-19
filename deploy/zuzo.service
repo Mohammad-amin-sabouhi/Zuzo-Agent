@@ -1,0 +1,17 @@
+[Unit]
+Description=Zuzo White Fox AI Agent (Telegram + Bale bots)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/zuzo
+ExecStart=/opt/zuzo/zuzo serve
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+Environment=ZUZO_HOME=/root/.zuzo
+
+[Install]
+WantedBy=multi-user.target

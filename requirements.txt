@@ -1,0 +1,3 @@
+# Zuzo has no required third-party dependencies. It runs with Python 3.10+ standard library only.
+# Optional: only needed for logging into a personal Telegram user account (not a bot):
+# telethon>=1.36
